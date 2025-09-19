@@ -1,0 +1,344 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+body {
+    box-sizing: border-box;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+:root {
+    --bg-color: black;
+    --second-bg-color: #000000;
+    --text-color: #ffffff;
+    --main-color: #0ef;
+}
+nav {
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav li {
+    height: 50%;
+    padding: 1rem;
+}
+nav a {
+    height: 100%;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    color: var(--text-color);
+}
+.nav-img:first-child {
+    margin-right: auto;
+    width: 5rem;
+    padding-left: 4rem;
+}
+nav li:last-child {
+    margin-left: auto;
+    padding-right: 4rem;
+}
+.cad {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15rem;
+    row-gap: 15px;
+}
+.cad img {
+    width: 25rem;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.desc {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(254, 253, 253);
+    font-size: 13px;
+    padding-top: 10px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.btn__wrapper {
+    background-color: transparent;
+    border: 1px solid #eb48f7;
+    color: #eb48f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    object-fit: contain;
+    width: 300px;
+    padding: 12px 0;
+    column-gap: 10px;
+    margin: auto;
+    border-radius: 32px;
+}
+.button1 {
+    background-color: transparent;
+    border: none;
+    color: #eb48f7;
+    font-size: 15px;
+}
+.right__arrow {
+    color: #eb48f7;
+}
+.cad h3 {
+    font-size: 6rem;
+    font-family: "Trebuchet MS";
+}
+.cad .desc {
+    font-size: 1.4rem;
+}
+.about-container {
+    margin-top: 35rem;
+    text-align: center;
+    margin-bottom: 30rem;
+}
+.scroll-text {
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    color: #aaa;
+}
+.about-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.about-write {
+    flex: 1;
+    text-align: left;
+}
+.about-write h3 {
+    font-size: 4.5rem;
+    margin-bottom: 1rem;
+}
+.about-write h6 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #ddd;
+}
+.about-write .highlight {
+    color: rgb(255, 2, 255);
+    font-weight: 600;
+}
+.about-image img {
+    width: 20rem;
+    border-radius: 8px;
+}
+.app-container {
+    margin-top: 20rem;
+    text-align: center;
+    background-image: linear-gradient(to bottom, purple, whitesmoke);
+
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    margin: 0 auto;
+    gap: 5rem;
+    justify-content: center;
+}
+.app-write {
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+    width: 500px;
+}
+.h3_write {
+    text-align: left;
+    font-size: 50px;
+}
+.highlight {
+    color: black;
+}
+.features-list {
+    list-style-type: disc;
+    font-size: 1.4rem;
+    line-height: 1.1;
+    color: #fff;
+    font-weight: lighter;
+    text-align: start;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+.features-list li {
+}
+.app__btn__wrapper {
+    padding: 0.3rem;
+    border-radius: 10px;
+    object-fit: contain;
+    display: flex;
+    justify-content: flex-start;
+    background-color: transparent(0, 0, 255, 0.069);
+    width: 8rem;
+    border-style: solid;
+}
+.app__button1 {
+    background-color: transparent;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+.app__btn__wrapper i {
+    color: rgb(255, 255, 255);
+}
+.mobile {
+    /* flex: 1; */
+    display: flex;
+    justify-content: flex-start;
+}
+.mobile img {
+    height: 100vh;
+    object-fit: cover;
+    max-width: 70%;
+    height: 80%;
+}
+/* product styling */
+.products-container {
+    margin-top: 15rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 0 15rem; */
+    text-align: start;
+    font-weight: lighter;
+    padding: 0 9rem;
+}
+.left-container {
+    display: flex;
+    justify-content: space-around;
+    word-spacing: 2px;
+    margin-right: 3rem;
+}
+.right-container {
+    margin-right: 2rem;
+    margin-left: 5rem;
+}
+.text {
+    font-size: 2rem;
+    padding: 0 1rem;
+}
+.highlights-product {
+    color: #eb48f7;
+}
+.img-products {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.top-product-image {
+    margin-bottom: 5rem;
+}
+.right-product-image {
+    margin-top: 11rem;
+}
+.middle-image {
+    margin-left: 5rem;
+}
+.p-products {
+    padding-bottom: 4rem;
+}
+.h1-products {
+    padding-bottom: 4rem;
+}
+/* action styling */
+.action-container {
+    margin-top: 30rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    font-weight: 10rem;
+    font-family: Verdana, Geneva, Tahoma;
+}
+.action-wrapper {
+    text-align: center;
+    width: 100%;
+    font-size: 2rem;
+}
+.d-text {
+    font-size: 5rem;
+    margin: 3rem 0;
+}
+.dd-models-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+i {
+    color: #eb48f7;
+}
+.p-model {
+}
+.dl-btn {
+    font-size: 1.2rem;
+    background-color: transparent;
+    border: none;
+    color: #fffdfd;
+    padding-bottom: 1rem;
+}
+.da-btn {
+    margin: 3rem 44rem;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #eb48f7;
+    /* width: auto; */
+    padding: 0.3rem 0.5rem;
+}
+.or {
+    margin: 3rem 0;
+}
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25rem;
+}
+.left-section {
+    text-align: start;
+    font-size: 1.5rem;
+    margin: auto 5rem;
+    padding: 10rem 3rem;
+}
+.right-section {
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+}
+table {
+    margin: auto 3rem;
+    /* padding: 0 5rem; */
+    font-size: 15px;
+    width: 50vw;
+    height: 12rem;
+}
+th {
+    text-align: left;
+    padding: 0.5rem 0;
+    color: rgba(245, 245, 245, 0.62);
+}
+td {
+    width: 70px;
+}
